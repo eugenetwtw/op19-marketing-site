@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  --cover-blue: #3566b3;
+  --cover-blue-deep: #244a86;
+  --cover-blue-ink: #1a335c;
+  --paper: #f6f1e7;
+  --paper-2: #efe6d6;
+  --ink: #1c2433;
+  --ink-soft: #4a5568;
+  --line: rgba(53, 102, 179, 0.22);
+  --cream: #f8f4ec;
+}
+
+@theme inline {
+  --color-brand: var(--cover-blue);
+  --color-brand-deep: var(--cover-blue-deep);
+  --color-brand-ink: var(--cover-blue-ink);
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-cream: var(--cream);
+  --font-sans: var(--font-noto-sans);
+  --font-serif: var(--font-noto-serif);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-noto-sans), "Noto Sans TC", sans-serif;
+}
+
+::selection {
+  background: rgba(53, 102, 179, 0.22);
+}
+
+.font-serif {
+  font-family: var(--font-noto-serif), "Noto Serif TC", serif;
+}
+
+.rule {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(248, 244, 236, 0.7), transparent);
+}
+
+.rule-ink {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(53, 102, 179, 0.45), transparent);
+}
+
+.book-stage {
+  perspective: 1400px;
+}
+
+.book-3d {
+  transform: rotateY(-16deg) rotateX(4deg);
+  transform-style: preserve-3d;
+  box-shadow:
+    18px 28px 50px rgba(10, 22, 48, 0.38),
+    2px 0 0 rgba(255, 255, 255, 0.18) inset;
+}
+
+.star-mark {
+  width: 2.4rem;
+  height: 3.4rem;
+}
+
+@media (max-width: 768px) {
+  .book-3d {
+    transform: none;
+  }
+}
+
+.lightbox-backdrop {
+  background: rgba(8, 14, 26, 0.96);
+}
