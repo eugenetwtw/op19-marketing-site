@@ -17,6 +17,7 @@ import {
   galleryImages,
   googlePlayUrl,
   images,
+  pubuUrl,
   parts,
   preface,
   quotes,
@@ -85,27 +86,39 @@ export function MarketingPage() {
                   </div>
                 ))}
               </div>
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                <a
-                  href={googlePlayUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center rounded-full bg-cream px-6 py-3 text-sm font-medium text-brand-ink transition hover:bg-white"
-                >
-                  Google Play 圖書已上架，前往購買
-                </a>
-                <a
-                  href="#chapters"
-                  className="inline-flex items-center justify-center rounded-full border border-cream/50 px-6 py-3 text-sm font-medium text-cream transition hover:bg-white/10"
-                >
-                  探索全書架構
-                </a>
-                <a
-                  href="#debates"
-                  className="inline-flex items-center justify-center rounded-full border border-cream/50 px-6 py-3 text-sm font-medium text-cream transition hover:bg-white/10"
-                >
-                  直球對決試讀
-                </a>
+              <div className="mt-8 flex flex-col gap-3">
+                <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                  <a
+                    href={googlePlayUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center rounded-full bg-cream px-6 py-3 text-sm font-medium text-brand-ink transition hover:bg-white"
+                  >
+                    Google Play 圖書已上架，前往購買
+                  </a>
+                  <a
+                    href={pubuUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center rounded-full bg-cream px-6 py-3 text-sm font-medium text-brand-ink transition hover:bg-white"
+                  >
+                    Pubu 已上架，前往購買
+                  </a>
+                </div>
+                <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                  <a
+                    href="#chapters"
+                    className="inline-flex items-center justify-center rounded-full border border-cream/50 px-6 py-3 text-sm font-medium text-cream transition hover:bg-white/10"
+                  >
+                    探索全書架構
+                  </a>
+                  <a
+                    href="#debates"
+                    className="inline-flex items-center justify-center rounded-full border border-cream/50 px-6 py-3 text-sm font-medium text-cream transition hover:bg-white/10"
+                  >
+                    直球對決試讀
+                  </a>
+                </div>
               </div>
             </div>
             <div className="book-stage flex justify-center lg:justify-end">
@@ -521,6 +534,16 @@ export function MarketingPage() {
                 className="underline-offset-4 hover:underline"
               >
                 Google Play 圖書已上架，前往購買
+              </a>
+            </p>
+            <p>
+              <a
+                href={pubuUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline-offset-4 hover:underline"
+              >
+                Pubu 已上架，前往購買
               </a>
             </p>
             <p>{book.purchaseNote}</p>
