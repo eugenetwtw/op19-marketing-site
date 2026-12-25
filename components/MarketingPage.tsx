@@ -88,12 +88,12 @@ export function MarketingPage() {
                 ))}
               </div>
               <div className="mt-8 flex flex-col gap-3">
-                <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                <div className="grid max-w-md gap-3">
                   <a
                     href={googlePlayUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center rounded-full bg-cream px-5 py-3 text-center text-sm font-medium text-brand-ink transition hover:bg-white sm:px-6"
+                    className="inline-flex w-full items-center justify-center rounded-full bg-cream px-6 py-3 text-center text-sm font-medium text-brand-ink transition hover:bg-white"
                   >
                     Google Play 圖書已上架，前往購買
                   </a>
@@ -101,7 +101,7 @@ export function MarketingPage() {
                     href={amazonKdpUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center rounded-full bg-cream px-5 py-3 text-center text-sm font-medium text-brand-ink transition hover:bg-white sm:px-6"
+                    className="inline-flex w-full items-center justify-center rounded-full bg-cream px-6 py-3 text-center text-sm font-medium text-brand-ink transition hover:bg-white"
                   >
                     Amazon KDP 已上架，前往購買
                   </a>
@@ -109,7 +109,7 @@ export function MarketingPage() {
                     href={pubuUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center rounded-full bg-cream px-5 py-3 text-center text-sm font-medium text-brand-ink transition hover:bg-white sm:px-6"
+                    className="inline-flex w-full items-center justify-center rounded-full bg-cream px-6 py-3 text-center text-sm font-medium text-brand-ink transition hover:bg-white"
                   >
                     Pubu 已上架，前往購買
                   </a>
