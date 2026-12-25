@@ -33,6 +33,8 @@ export const book = {
 export const googlePlayUrl =
   "https://play.google.com/store/books/details?id=231FEgAAQBAJ&pli=1";
 
+export const pubuUrl = "https://www.pubu.com.tw/ebook/721976";
+
 export type PurchaseChannel = {
   id: string;
   name: string;
@@ -56,8 +58,8 @@ export const purchaseChannels: PurchaseChannel[] = [
   {
     id: "pubu",
     name: "Pubu",
-    href: null,
-    status: "pending",
+    href: pubuUrl,
+    status: "available",
   },
   {
     id: "apple-books",
