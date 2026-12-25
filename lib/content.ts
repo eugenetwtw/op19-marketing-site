@@ -33,6 +33,8 @@ export const book = {
 export const googlePlayUrl =
   "https://play.google.com/store/books/details?id=231FEgAAQBAJ&pli=1";
 
+export const amazonKdpUrl = "https://www.amazon.com/dp/B0HXP3S6ZR";
+
 export const pubuUrl = "https://www.pubu.com.tw/ebook/721976";
 
 export type PurchaseChannel = {
@@ -52,8 +54,8 @@ export const purchaseChannels: PurchaseChannel[] = [
   {
     id: "amazon-kdp",
     name: "Amazon KDP",
-    href: null,
-    status: "pending",
+    href: amazonKdpUrl,
+    status: "available",
   },
   {
     id: "pubu",

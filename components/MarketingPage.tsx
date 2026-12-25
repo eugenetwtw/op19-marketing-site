@@ -14,6 +14,7 @@ import {
   chapterTwelveClose,
   credits,
   debates,
+  amazonKdpUrl,
   galleryImages,
   googlePlayUrl,
   images,
@@ -92,15 +93,23 @@ export function MarketingPage() {
                     href={googlePlayUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center rounded-full bg-cream px-6 py-3 text-sm font-medium text-brand-ink transition hover:bg-white"
+                    className="inline-flex items-center justify-center rounded-full bg-cream px-5 py-3 text-center text-sm font-medium text-brand-ink transition hover:bg-white sm:px-6"
                   >
                     Google Play 圖書已上架，前往購買
+                  </a>
+                  <a
+                    href={amazonKdpUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center rounded-full bg-cream px-5 py-3 text-center text-sm font-medium text-brand-ink transition hover:bg-white sm:px-6"
+                  >
+                    Amazon KDP 已上架，前往購買
                   </a>
                   <a
                     href={pubuUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center rounded-full bg-cream px-6 py-3 text-sm font-medium text-brand-ink transition hover:bg-white"
+                    className="inline-flex items-center justify-center rounded-full bg-cream px-5 py-3 text-center text-sm font-medium text-brand-ink transition hover:bg-white sm:px-6"
                   >
                     Pubu 已上架，前往購買
                   </a>
@@ -534,6 +543,16 @@ export function MarketingPage() {
                 className="underline-offset-4 hover:underline"
               >
                 Google Play 圖書已上架，前往購買
+              </a>
+            </p>
+            <p>
+              <a
+                href={amazonKdpUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline-offset-4 hover:underline"
+              >
+                Amazon KDP 已上架，前往購買
               </a>
             </p>
             <p>
