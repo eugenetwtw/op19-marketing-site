@@ -27,6 +27,6 @@ npm start
 
 ## 內容來源
 
-文案、金句、章節摘要、圖說與出版資訊取自最新完成稿整理資料。Google Play 圖書與 Pubu 已上架，購書連結為 [Google Play 圖書](https://play.google.com/store/books/details?id=231FEgAAQBAJ&pli=1) 與 [Pubu](https://www.pubu.com.tw/ebook/721976)；其餘通路（Amazon KDP、Apple Books、紙本書）待出版上架後更新。目前聯絡方式為電話 `04-2238-0017`。
+文案、金句、章節摘要、圖說與出版資訊取自最新完成稿整理資料。Google Play 圖書、Pubu 與 Amazon KDP 已上架，購書連結為 [Google Play 圖書](https://play.google.com/store/books/details?id=231FEgAAQBAJ&pli=1)、[Pubu](https://www.pubu.com.tw/ebook/721976) 與 [Amazon KDP](https://www.amazon.com/dp/B0HXP3S6ZR)；Apple Books 與紙本書仍待更新。目前聯絡方式為電話 `04-2238-0017`。
 
 銷售書籍的收入扣掉成本的剩餘，我會把它捐給台灣台中的東海靈糧堂，還有台灣的 Hope 教會。

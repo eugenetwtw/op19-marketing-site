@@ -14,6 +14,7 @@ import {
   chapterTwelveClose,
   credits,
   debates,
+  amazonKdpUrl,
   galleryImages,
   googlePlayUrl,
   images,
@@ -87,20 +88,28 @@ export function MarketingPage() {
                 ))}
               </div>
               <div className="mt-8 flex flex-col gap-3">
-                <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                <div className="grid max-w-md gap-3">
                   <a
                     href={googlePlayUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center rounded-full bg-cream px-6 py-3 text-sm font-medium text-brand-ink transition hover:bg-white"
+                    className="inline-flex w-full items-center justify-center rounded-full bg-cream px-6 py-3 text-center text-sm font-medium text-brand-ink transition hover:bg-white"
                   >
                     Google Play 圖書已上架，前往購買
+                  </a>
+                  <a
+                    href={amazonKdpUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex w-full items-center justify-center rounded-full bg-cream px-6 py-3 text-center text-sm font-medium text-brand-ink transition hover:bg-white"
+                  >
+                    Amazon KDP 已上架，前往購買
                   </a>
                   <a
                     href={pubuUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center rounded-full bg-cream px-6 py-3 text-sm font-medium text-brand-ink transition hover:bg-white"
+                    className="inline-flex w-full items-center justify-center rounded-full bg-cream px-6 py-3 text-center text-sm font-medium text-brand-ink transition hover:bg-white"
                   >
                     Pubu 已上架，前往購買
                   </a>
@@ -534,6 +543,16 @@ export function MarketingPage() {
                 className="underline-offset-4 hover:underline"
               >
                 Google Play 圖書已上架，前往購買
+              </a>
+            </p>
+            <p>
+              <a
+                href={amazonKdpUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline-offset-4 hover:underline"
+              >
+                Amazon KDP 已上架，前往購買
               </a>
             </p>
             <p>
