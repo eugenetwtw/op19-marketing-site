@@ -25,8 +25,53 @@ export const book = {
   copyrightEn: "© Copyright 2025–2026 Eugene Chang (ChartGreen Consult). All Rights Reserved.",
   photoNote:
     "本書照片除另行標示者外，均為作者親攝或自有藏書實拍；各章概念圖表為解析書中觀念所繪製之原創資訊圖解",
-  purchaseNote: "購書連結待出版上架後更新",
+  purchaseNote: "其餘購書通路待出版上架後更新",
+  donationNote:
+    "銷售書籍的收入扣掉成本的剩餘，我會把它捐給台灣台中的東海靈糧堂，還有台灣的 Hope 教會。",
 };
+
+export const googlePlayUrl =
+  "https://play.google.com/store/books/details?id=231FEgAAQBAJ&pli=1";
+
+export type PurchaseChannel = {
+  id: string;
+  name: string;
+  href: string | null;
+  status: "available" | "pending";
+};
+
+export const purchaseChannels: PurchaseChannel[] = [
+  {
+    id: "google-play",
+    name: "Google Play 圖書",
+    href: googlePlayUrl,
+    status: "available",
+  },
+  {
+    id: "amazon-kdp",
+    name: "Amazon KDP",
+    href: null,
+    status: "pending",
+  },
+  {
+    id: "pubu",
+    name: "Pubu",
+    href: null,
+    status: "pending",
+  },
+  {
+    id: "apple-books",
+    name: "Apple Books",
+    href: null,
+    status: "pending",
+  },
+  {
+    id: "print",
+    name: "紙本書",
+    href: null,
+    status: "pending",
+  },
+];
 
 export const stats = [
   { value: "序＋5 大部分＋12 章", label: "全書結構" },
@@ -42,6 +87,7 @@ export const navItems = [
   { href: "#gallery", label: "圖解實拍" },
   { href: "#author", label: "作者簡介" },
   { href: "#specs", label: "書籍資訊" },
+  { href: "#purchase", label: "購書" },
 ];
 
 export const images = {
