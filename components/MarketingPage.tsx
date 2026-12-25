@@ -5,6 +5,7 @@ import { useMemo, useState } from "react";
 import { Figure } from "@/components/Figure";
 import { Header } from "@/components/Header";
 import { Lightbox } from "@/components/Lightbox";
+import { PurchaseChannels } from "@/components/PurchaseChannels";
 import { StarMark, Walkers } from "@/components/StarMark";
 import {
   author,
@@ -14,6 +15,7 @@ import {
   credits,
   debates,
   galleryImages,
+  googlePlayUrl,
   images,
   parts,
   preface,
@@ -83,10 +85,18 @@ export function MarketingPage() {
                   </div>
                 ))}
               </div>
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                <a
+                  href={googlePlayUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center rounded-full bg-cream px-6 py-3 text-sm font-medium text-brand-ink transition hover:bg-white"
+                >
+                  Google Play 圖書已上架，前往購買
+                </a>
                 <a
                   href="#chapters"
-                  className="inline-flex items-center justify-center rounded-full bg-cream px-6 py-3 text-sm font-medium text-brand-ink transition hover:bg-white"
+                  className="inline-flex items-center justify-center rounded-full border border-cream/50 px-6 py-3 text-sm font-medium text-cream transition hover:bg-white/10"
                 >
                   探索全書架構
                 </a>
@@ -465,9 +475,19 @@ export function MarketingPage() {
               <p className="mt-2 text-sm text-cream/80">
                 {book.firstEdition}　{book.edition}
               </p>
-              <p className="mt-4 rounded-sm border border-white/20 bg-white/10 px-4 py-3 text-sm leading-7">
-                {book.purchaseNote}
-              </p>
+              <div id="purchase" className="mt-8 scroll-mt-24">
+                <p className="text-sm tracking-[0.24em] text-cream/75">購書通路</p>
+                <h3 className="mt-2 font-serif text-2xl">電子書與紙本書</h3>
+                <div className="mt-4">
+                  <PurchaseChannels tone="dark" />
+                </div>
+                <p className="mt-4 text-sm leading-7 text-cream/80">
+                  {book.purchaseNote}
+                </p>
+                <p className="mt-4 rounded-sm border border-white/20 bg-white/10 px-4 py-3 text-sm leading-7">
+                  {book.donationNote}
+                </p>
+              </div>
               <div className="mt-6 grid gap-2 text-sm text-cream/80 sm:grid-cols-2">
                 {credits.map((item) => (
                   <p key={item.label}>
@@ -493,7 +513,18 @@ export function MarketingPage() {
             <p>
               {book.publisher}　{book.phone}
             </p>
+            <p>
+              <a
+                href={googlePlayUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline-offset-4 hover:underline"
+              >
+                Google Play 圖書已上架，前往購買
+              </a>
+            </p>
             <p>{book.purchaseNote}</p>
+            <p className="mt-2 max-w-sm">{book.donationNote}</p>
           </div>
         </div>
       </footer>
