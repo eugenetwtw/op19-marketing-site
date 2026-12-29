@@ -15,6 +15,7 @@ import {
   credits,
   debates,
   amazonKdpUrl,
+  appleBooksUrl,
   galleryImages,
   googlePlayUrl,
   images,
@@ -112,6 +113,14 @@ export function MarketingPage() {
                     className="inline-flex w-full items-center justify-center rounded-full bg-cream px-6 py-3 text-center text-sm font-medium text-brand-ink transition hover:bg-white"
                   >
                     Pubu 已上架，前往購買
+                  </a>
+                  <a
+                    href={appleBooksUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex w-full items-center justify-center rounded-full bg-cream px-6 py-3 text-center text-sm font-medium text-brand-ink transition hover:bg-white"
+                  >
+                    Apple Books 已上架，前往購買
                   </a>
                 </div>
                 <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
@@ -563,6 +572,16 @@ export function MarketingPage() {
                 className="underline-offset-4 hover:underline"
               >
                 Pubu 已上架，前往購買
+              </a>
+            </p>
+            <p>
+              <a
+                href={appleBooksUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline-offset-4 hover:underline"
+              >
+                Apple Books 已上架，前往購買
               </a>
             </p>
             <p>{book.purchaseNote}</p>
