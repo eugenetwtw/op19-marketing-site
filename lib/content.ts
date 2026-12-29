@@ -37,6 +37,9 @@ export const amazonKdpUrl = "https://www.amazon.com/dp/B0HXP3S6ZR";
 
 export const pubuUrl = "https://www.pubu.com.tw/ebook/721976";
 
+export const appleBooksUrl =
+  "https://books.apple.com/us/book/%E5%9F%BA%E7%9D%A3%E5%BE%92%E7%9A%84%E6%80%AA%E7%95%B0%E8%A1%8C%E7%82%BA%E5%92%8C%E7%98%8B%E7%8B%82%E6%83%B3%E6%B3%95/id6851918883?ls=1";
+
 export type PurchaseChannel = {
   id: string;
   name: string;
@@ -66,8 +69,8 @@ export const purchaseChannels: PurchaseChannel[] = [
   {
     id: "apple-books",
     name: "Apple Books",
-    href: null,
-    status: "pending",
+    href: appleBooksUrl,
+    status: "available",
   },
   {
     id: "print",
